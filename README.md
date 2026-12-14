@@ -30,7 +30,7 @@ Claude Code reads an app's real ranks, demand and difficulty from HappyKeywords 
 
 - macOS 14 or later (Apple silicon or Intel)
 - HappyKeywords in /Applications: download at https://happykeywords.com/?ref=github-mcp
-- 7-day free trial, no card. Then a one-time license ($29 in Early Access). No subscription.
+- 7-day free trial, no card. Then a one-time license (price: https://happykeywords.com/pricing). No subscription.
 - Tools list without a license; tool calls need the trial or a license.
 
 ## Connect
