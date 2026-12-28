@@ -2,9 +2,9 @@
   "manifest_version": "0.3",
   "name": "happykeywords",
   "display_name": "HappyKeywords",
-  "version": "1.0.0",
-  "description": "App Store keyword research (ASO) from your AI agent: ranks in 50+ countries, demand and difficulty estimates, listing audits and rewrites.",
-  "long_description": "Connects your agent to HappyKeywords, a Mac app for App Store keywords. Ask which keywords to target, where your app ranks in 50+ countries and what to fix in your listing. Everything runs on your Mac. Needs HappyKeywords installed in /Applications (7-day free trial, then a one-time license; no subscription). Uploads to App Store Connect happen only after you approve a preview, and nothing is ever submitted for review.",
+  "version": "1.1.0",
+  "description": "App Store and Google Play keyword research (ASO) from your AI agent: ranks in 50 App Store and 49 Google Play countries, demand and difficulty estimates, listing audits and rewrites.",
+  "long_description": "Connects your agent to HappyKeywords, a Mac app for App Store and Google Play keywords. Ask which keywords to target, where your app ranks in each country (50 on the App Store, 49 on Google Play) and what to fix in your listing. Everything runs on your Mac. Needs HappyKeywords installed in /Applications (7-day free trial, then a one-time license; no subscription). Uploads to App Store Connect happen only after you approve a preview, and are never submitted for review. No tool sends anything to Google Play: you do that yourself in the app's window.",
   "author": { "name": "Yury Brei", "url": "https://happykeywords.com" },
   "homepage": "https://happykeywords.com",
   "documentation": "https://happykeywords.com/docs/mcp",
@@ -20,7 +20,7 @@
       "env": {}
     }
   },
-  "keywords": ["aso", "app store", "keywords", "app store optimization", "ios", "app store connect"],
+  "keywords": ["aso", "app store", "google play", "keywords", "app store optimization", "ios", "app store connect"],
   "license": "Proprietary",
   "compatibility": { "platforms": ["darwin"] }
 }
