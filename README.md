@@ -2,9 +2,9 @@
 
 [![HappyKeywords MCP on mcprush](https://mcprush.com/badge/happykeywords-mcp/score.svg)](https://mcprush.com/to/happykeywords-mcp?ref=badge)
 
-App Store keyword research (ASO) from your AI agent. Ask Claude Code, Codex, Cursor, Claude or any
-MCP app which keywords to target, where your app ranks in 50+ countries, and what to fix in your
-listing.
+App Store and Google Play keyword research (ASO) from your AI agent. Ask Claude Code, Codex, Cursor,
+Claude or any MCP app which keywords to target, where your app ranks in each country (50 on the App
+Store, 49 on Google Play), and what to fix in your listing.
 
 The MCP server is built into **HappyKeywords**, a Mac app. This repo holds the setup and the tool
 list, plus a small bundle that starts the app's server; the app's source isn't here. Docs: https://happykeywords.com/docs/mcp
@@ -17,14 +17,16 @@ Claude Code reads an app's real ranks, demand and difficulty from HappyKeywords 
 
 ## What it does
 
-- Track your apps and competitors in 50+ countries, with daily ranks
-- Estimated demand and difficulty for every keyword (0–100 estimates from App Store search results, not Apple's search counts)
+- Track your apps and competitors on the App Store (50 countries) and Google Play (49 countries)
+- Estimated demand and difficulty for every keyword (0–100 estimates from each store's own search results, not Apple's or Google's search counts)
 - An Audit that scores your listing out of 100 and says what to fix first
-- Write and localize name, subtitle and keyword options
-- Upload them into your draft version in App Store Connect: a preview first, Undo after. Nothing is ever submitted for review.
+- Write and localize your listing: name, subtitle and keywords on the App Store; title, short description and full description on Google Play
+- App Store: upload into your draft version in App Store Connect, with a preview first and Undo after. Nothing is submitted for review.
+- Google Play: no MCP tool sends anything. With a Play Console key, you send the listing for Google's review yourself, in the app's window, and can undo it there.
+- Results: your ranks before and after each listing change
 - Hot niches and product ideas before you build
 
-112 tools. Long jobs run inside the app; the agent follows them with `wait`.
+145 tools. Long jobs run inside the app; the agent follows them with `wait`.
 
 ## Requirements
 
@@ -77,20 +79,21 @@ codex mcp add happykeywords -- "/Applications/HappyKeywords.app/Contents/MacOS/H
 
 | Group | Tools |
 |---|---|
-| Apps, keywords and ranks | 41 |
+| Apps, keywords and ranks | 56 |
 | App Store Connect | 5 |
-| AI and jobs | 18 |
-| Top earners | 7 |
-| Audit | 4 |
-| Optimize | 33 |
+| AI and jobs | 19 |
+| Top earners | 8 |
+| Audit | 8 |
+| Results | 9 |
+| Optimize | 36 |
 | Upload | 4 |
 
 Full list with inputs: https://happykeywords.com/docs/mcp#tools
 
 ## Privacy
 
-Everything runs on your Mac. App Store Connect keys stay in the macOS Keychain, and no MCP tool can
-read them. Uploads happen only after you approve the preview.
+Everything runs on your Mac. App Store Connect and Play Console keys stay in the macOS Keychain, and no
+MCP tool can read them. Uploads happen only after you approve the preview.
 
 ## Support
 
